@@ -20,7 +20,7 @@ We are going to explain those steps :
 9. End of the algorithm.
 
 ## Instructions
-As you have seen previously, an algorithm is a suite of instructions. We are going to see what are those instructions. Every snipped here is written in [pseudocode](https://en.wikipedia.org/wiki/Pseudocode).
+As you have seen previously, an algorithm is a suite of instructions. We are going to see what are those instructions. Every snipped here is written in [pseudocode](https://en.wikipedia.org/wiki/Pseudocode) and in "Algogo language" at the end of each description.
 
 ### Assignment
 This instruction allows you to assign a value to a variable :
@@ -28,7 +28,9 @@ This instruction allows you to assign a value to a variable :
 	0 → A
 	A + 1 → A
 
-The value of the variable _A_ is now **1**.
+The value of the variable _A_ is now **1**. In Algogo :
+
+![ASSIGN_VALUE_TO_VARIABLE A → 0](https://github.com/Skyost/Algogo/blob/gh-pages/assets/img/wiki-images/basics/assignment.png)
 
 ### Condition
 With this instruction, you can run a specific action only if one (or more) condition is met.
@@ -46,7 +48,9 @@ You can run an action if the condition is not satisfied too :
 	ELSE
 		0 → A
 
-In this snippet, we are first giving the value **1** to _A_ and testing if this variable is equal to **0**. It is false so we are running the code below the _ELSE_.
+In this snippet, we are first giving the value **1** to _A_ and testing if this variable is equal to **0**. It is false so we are running the code below the _ELSE_. In Algogo :
+
+![ASSIGN_VALUE_TO_VARIABLE A → 1 IF A == 0 ...](https://github.com/Skyost/Algogo/blob/gh-pages/assets/img/wiki-images/basics/condition.png)
 
 ### Input and output (I/O)
 You can prompt the user to give a value to a variable :
@@ -59,7 +63,9 @@ Now we are going to combine this with the output instruction :
 	INPUT A
 	OUTPUT A
 
-The algorithm will output what the user has entered.
+The algorithm will output what the user has entered. In Algogo :
+
+![READ_VARIABLE A SHOW_VARIABLE A](https://github.com/Skyost/Algogo/blob/gh-pages/assets/img/wiki-images/basics/io.png)
 
 ### Loops
 An algorithm can run an action multiple times thanks to something called _loops_. There are two main types of loops :
@@ -72,15 +78,19 @@ This instruction allows you to run a specific action while a condition is met. E
 		A + 1 → A
 		DISP A
 
-This snippet while run the code below the _WHILE_ 9 times and will display `1 2 3 4 5 6 7 8 9`.
+This snippet while run the code below the _WHILE_ 9 times and will display `1 2 3 4 5 6 7 8 9`. In Algogo : 
+
+![WHILE A < 10 ...](https://github.com/Skyost/Algogo/blob/gh-pages/assets/img/wiki-images/basics/while.png)
 
 #### For
 This loop is used to repeat a section of code known number of times. Sometimes it is the computer that knows how many times, not you, but it is still known. An example :
 
-	FOR A FROM 0 TO 9
+	FOR A FROM 0 TO 10
 		DISP A
 
-This code will run exactly the same action as the previous one. It is your job to choose the most optimized instruction.
+This code will run exactly the same action as the previous one. It is your job to choose the most optimized instruction. In Algogo :
+
+![FOR A FROM 0 TO 10 ...](https://github.com/Skyost/Algogo/blob/gh-pages/assets/img/wiki-images/basics/for.png)
 
 ## Conclusion
 We have seen everything you need to begin in Algogo with a correct level. Take your keyboards !
