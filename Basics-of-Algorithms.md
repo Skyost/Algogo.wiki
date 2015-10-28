@@ -20,7 +20,7 @@ We are going to explain those steps :
 9. End of the algorithm.
 
 ## Instructions
-As you have seen previously, an algorithm is a suite of instructions. We are going to see what are those instructions.
+As you have seen previously, an algorithm is a suite of instructions. We are going to see what are those instructions. Every snipped here is written in [pseudocode](https://en.wikipedia.org/wiki/Pseudocode).
 
 ### Assignment
 This instruction allows you to assign a value to a variable :
@@ -60,3 +60,27 @@ Now we are going to combine this with the output instruction :
 	OUTPUT A
 
 The algorithm will output what the user has entered.
+
+### Loops
+An algorithm can run an action multiple times thanks to something called _loops_. There are two main types of loops :
+
+#### While
+This instruction allows you to run a specific action while a condition is met. Example :
+
+	0 → A
+	WHILE A < 10
+		A + 1 → A
+		DISP A
+
+This snippet while run the code below the _WHILE_ 9 times and will display `1 2 3 4 5 6 7 8 9`.
+
+#### For
+This loop is used to repeat a section of code known number of times. Sometimes it is the computer that knows how many times, not you, but it is still known. An example :
+
+	FOR A FROM 0 TO 9
+		DISP A
+
+This code will run exactly the same action as the previous one. It is your job to choose the most optimized instruction.
+
+## Conclusion
+We have seen everything you need to begin in Algogo with a correct level. Take your keyboards !
