@@ -1,0 +1,36 @@
+# Algogo Desktop
+Here is the documentation of Algogo Desktop. You need to know the [Basics of Algorithms](https://github.com/Skyost/Algogo/wiki/Basics-of-Algorithms) before continuing further.
+
+## GUI
+Here is the software GUI :
+
+![Algogo Desktop GUI](http://i.imgur.com/iXQsLq4.png)
+
+Color      | Description
+-----------|----------------------------------------------------------------------------------------------------
+**RED**    | The _menu bar_, you can open, save, edit title and authors of an algorithm, ...
+**YELLOW** | The _algorithm tree_, you can visualize the current algorithm.
+**GREEN**  | The _title_, you can see the algorithm's title, author and whether it has changed since the last save (with the little *).
+**BLUE**   | The _sidebar_, you can alter the lines or test your algorithm.
+
+## The console
+Here is the Algogo Desktop console :
+
+![The console](http://i.imgur.com/LhemhjP.png)
+
+* The button **Run** allows you to interpret the algorithm.
+* If you tick **Debug**, the console will print the line before it is read.
+* The **Save output...** button allows you to save the output in a [HTML file](http://i.imgur.com/1LyjwYG.png).
+
+## Open or save an algorithm
+In the menu bar, click on _File_ and here you can open or save an algorithm. Two formats are currently available :   
+* **agg** : The default format, can be read through Notepad++ or any text editor (it's a [JSON](https://en.wikipedia.org/wiki/JSON) file).
+* **aggc** : Basically the same as **agg** but [gziped](https://en.wikipedia.org/wiki/Gzip).
+
+## Export your algorithm
+**Disclaimer** : This is a _Beta_ feature : there are still remaining some bugs ! Feel free to contribute [here](https://github.com/Skyost/Algogo/tree/core/src/fr/skyost/algo/core/language).
+
+Algogo Desktop now allows you to export your algorithm. You just have to go in _File_ → _Export..._ and select the language in which you want to export. An example with [this algorithm](http://www.algogo.xyz/assets/files/examples/InfiniteLoop.agg) :    
+* To [Java](https://gist.github.com/Skyost/bec7d4704b12b1622849#file-infiniteloop-agg-java).
+* To [JavaScript](https://gist.github.com/Skyost/bec7d4704b12b1622849#file-infiniteloop-agg-js).
+* To [PHP](https://gist.github.com/Skyost/bec7d4704b12b1622849#file-infiniteloop-agg-php).
