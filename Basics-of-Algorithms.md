@@ -18,3 +18,45 @@ We are going to explain those steps :
 7. We go to step 2.
 8. We print the value of the variable _A_.
 9. End of the algorithm.
+
+## Instructions
+As you have seen previously, an algorithm is a suite of instructions. We are going to see what are those instructions.
+
+### Assignment
+This instruction allows you to assign a value to a variable :
+
+	0 → A
+	A + 1 → A
+
+The value of the variable _A_ is now **1**.
+
+### Condition
+With this instruction, you can run a specific action only if one (or more) condition is met.
+
+	0 → A
+	IF A == 0
+		1 → A
+
+Here, we are assigning the value **0** to _A_ and we are testing if this variable is equal to **0**. As it is true, the value of _A_ is now **1**.    
+You can run an action if the condition is not satisfied too :
+
+	1 → A
+	IF A == 0
+		A + 1 → A
+	ELSE
+		0 → A
+
+In this snippet, we are first giving the value **1** to _A_ and testing if this variable is equal to **0**. It is false so we are running the code below the _ELSE_.
+
+### Input and output (I/O)
+You can prompt the user to give a value to a variable :
+
+	INPUT A
+
+The variable _A_ will take the value that the user will want to give.     
+Now we are going to combine this with the output instruction :
+
+	INPUT A
+	OUTPUT A
+
+The algorithm will output what the user has entered.
