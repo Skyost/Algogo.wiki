@@ -4,7 +4,7 @@ Here is the documentation of Algogo Desktop. You need to know the [Basics of Alg
 ## GUI
 Here is the software GUI :
 
-![Algogo Desktop GUI](http://i.imgur.com/iXQsLq4.png)
+![Algogo Desktop GUI](https://github.com/Skyost/Algogo/blob/gh-pages/assets/img/wiki-images/algogo-desktop/gui.png)
 
 Color      | Description
 -----------|----------------------------------------------------------------------------------------------------
@@ -16,7 +16,7 @@ Color      | Description
 ## The console
 Here is the Algogo Desktop console :
 
-![The console](http://i.imgur.com/LhemhjP.png)
+![The console](https://github.com/Skyost/Algogo/blob/gh-pages/assets/img/wiki-images/algogo-desktop/console.png)
 
 * The button **Run** allows you to interpret the algorithm.
 * If you tick **Debug**, the console will print the line before it is read.
