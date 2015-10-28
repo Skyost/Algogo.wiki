@@ -4,3 +4,9 @@
 * [What is an algorithm ?](https://github.com/Skyost/Algogo/wiki/Basics-of-Algorithms#what-is-an-algorithm-)
 * [Instructions](https://github.com/Skyost/Algogo/wiki/Basics-of-Algorithms#instructions)
 * [Conclusion](https://github.com/Skyost/Algogo/wiki/Basics-of-Algorithms#conclusion)
+
+[**Algogo Desktop**](https://github.com/Skyost/Algogo/wiki/Algogo-Desktop)
+* [GUI](https://github.com/Skyost/Algogo/wiki/Algogo-Desktop#gui)
+* [The console](https://github.com/Skyost/Algogo/wiki/Algogo-Desktop#the-console)
+* [Open or save an algorithm](https://github.com/Skyost/Algogo/wiki/Algogo-Desktop#open-or-save-an-algorithm)
+* [Export your algorithm](https://github.com/Skyost/Algogo/wiki/Algogo-Desktop#export-your-algorithm)
