@@ -1,6 +1,5 @@
 # Algogo Bukkit
-Here is the documentation of Algogo Bukkit. You don't really need to know the [Basics of Algorithms](https://github.com/Skyost/Algogo/wiki/Basics-of-Algorithms).     
-This page is mainly taken from the [BukkitDev page](http://dev.bukkit.org/bukkit-plugins/algogo-bukkit/).
+Here is the documentation of Algogo Bukkit. You don't really need to know the [Basics of Algorithms](https://github.com/Skyost/Algogo/wiki/Basics-of-Algorithms).
 
 ## How does it work ?
 You create an algorithm with Algogo Desktop (which can be downloaded here), place it in the algorithm folder and run it with /algogo launch [filename]. You can interrupt it with /algogo interrupt.    
