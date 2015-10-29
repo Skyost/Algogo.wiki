@@ -1,6 +1,19 @@
 # Algogo Desktop
 Here is the documentation of Algogo Desktop. You need to know the [Basics of Algorithms](https://github.com/Skyost/Algogo/wiki/Basics-of-Algorithms) before continuing further.
 
+## What is it ?
+Algogo Desktop is an algorithm editor and interpreter. Lightweight and easy to use, it is free and open-source.    
+It has a lot of features :
+* Lightweight.
+* Cross-platform.
+* Open-source.
+* Automatically checks for updates.
+* Print your algorithm or save it in your computer.
+* Give a title and an author to your algorithm.
+* Can be used for learning purposes.
+* Export your algorithm to other languages (PHP, JS, ...).
+* Many many more !
+
 ## GUI
 Here is the software GUI :
 
