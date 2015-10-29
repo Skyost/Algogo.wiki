@@ -2,7 +2,7 @@
 Here is the documentation of Algogo Bukkit. You don't really need to know the [Basics of Algorithms](https://github.com/Skyost/Algogo/wiki/Basics-of-Algorithms).
 
 ## How does it work ?
-You create an algorithm with Algogo Desktop (which can be downloaded here), place it in the algorithm folder and run it with /algogo launch [filename]. You can interrupt it with /algogo interrupt.    
+You create an algorithm with [Algogo Desktop](https://github.com/Skyost/Algogo/wiki/Algogo-Desktop), place it in the algorithm folder and run it with _/algogo launch [filename]_. You can interrupt it with _/algogo interrupt_.    
 Algogo Bukkit is like a console for your algorithms, directly in Minecraft.
 
 A list of commands is available below.
