@@ -11,3 +11,9 @@
 * [Open or save an algorithm](https://github.com/Skyost/Algogo/wiki/Algogo-Desktop#open-or-save-an-algorithm)
 * [Export your algorithm](https://github.com/Skyost/Algogo/wiki/Algogo-Desktop#export-your-algorithm)
 * [Using functions](https://github.com/Skyost/Algogo/wiki/Algogo-Desktop#using-functions)
+
+[**Algogo Bukkit**](https://github.com/Skyost/Algogo/wiki/Algogo-Bukkit)
+* [How does it work ?](https://github.com/Skyost/Algogo/wiki/Algogo-Bukkit#how-does-it-work-)
+* [Commands](https://github.com/Skyost/Algogo/wiki/Algogo-Bukkit#commands)
+* [Configuration](https://github.com/Skyost/Algogo/wiki/Algogo-Bukkit#configuration)
+* [BukkitDev Page](https://github.com/Skyost/Algogo/wiki/Algogo-Bukkit#bukkitdev-page)
