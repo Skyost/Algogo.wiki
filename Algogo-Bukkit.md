@@ -21,7 +21,7 @@ Depth 0 | Depth 1 | Depth 2 | Description |
 --------|---------|---------|--------------
 |config||||
 ||enable|||
-|||updater|Enable [[http://www.skyost.eu/skyupdater.txt|Skyupdater]].|
+|||updater|Enable [Skyupdater](http://www.skyost.eu/skyupdater.txt).|
 ||algorithms|||
 |||folder|The folder where you place your algorithms.|
 |||debug|If you want to debug your algorithms.|
