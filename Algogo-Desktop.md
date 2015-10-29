@@ -36,7 +36,7 @@ Algogo Desktop now allows you to export your algorithm. You just have to go in _
 * To [PHP](https://gist.github.com/Skyost/bec7d4704b12b1622849#file-infiniteloop-agg-php).
 
 ## Using functions
-Algogo is using Heartbeat to evaluate mathematical and boolean expressions. Therefore, its functions (and [operators](https://github.com/Skyost/Heartbeat#supported-operators)) are available. You can enter it when you assign a value to a variable or when the user is prompted to enter a variable for example.
+Algogo is using Heartbeat to evaluate mathematical and boolean expressions. Therefore, its [functions](https://github.com/Skyost/Heartbeat#supported-functions) (and [operators](https://github.com/Skyost/Heartbeat#supported-operators)) are available. You can enter it when you assign a value to a variable or when the user is prompted to enter a variable for example.
 
 ![The console](https://github.com/Skyost/Algogo/blob/gh-pages/assets/img/wiki-images/algogo-desktop/functions-0.png)
 ![The console](https://github.com/Skyost/Algogo/blob/gh-pages/assets/img/wiki-images/algogo-desktop/functions-1.png)
