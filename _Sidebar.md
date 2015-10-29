@@ -5,6 +5,14 @@
 * [Instructions](https://github.com/Skyost/Algogo/wiki/Basics-of-Algorithms#instructions)
 * [Conclusion](https://github.com/Skyost/Algogo/wiki/Basics-of-Algorithms#conclusion)
 
+[**Algogo Core**](https://github.com/Skyost/Algogo/wiki/Algogo-Core)
+* [Create an algorithm](https://github.com/Skyost/Algogo/wiki/Algogo-Core#create-an-algorithm)
+* [Adding instructions](https://github.com/Skyost/Algogo/wiki/Algogo-Core#adding-instructions)
+* [Listeners](https://github.com/Skyost/Algogo/wiki/Algogo-Core#listeners)
+* [Run and debug your algorithm](https://github.com/Skyost/Algogo/wiki/Algogo-Core#run-and-debug-your-algorithm)
+* [Translating in other languages](https://github.com/Skyost/Algogo/wiki/Algogo-Core#translating-in-other-languages)
+* [Serialization and deserialization](https://github.com/Skyost/Algogo/wiki/Algogo-Core#serialization-and-deserialization)
+
 [**Algogo Desktop**](https://github.com/Skyost/Algogo/wiki/Algogo-Desktop)
 * [What is it ?](https://github.com/Skyost/Algogo/wiki/Algogo-Desktop#what-is-it-)
 * [GUI](https://github.com/Skyost/Algogo/wiki/Algogo-Desktop#gui)
