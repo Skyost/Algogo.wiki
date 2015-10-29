@@ -20,7 +20,7 @@ Here is the Algogo Desktop console :
 
 * The button **Run** allows you to interpret the algorithm.
 * If you tick **Debug**, the console will print the line before it is read.
-* The **Save output...** button allows you to save the output in a [HTML file](http://i.imgur.com/1LyjwYG.png).
+* The **Save output...** button allows you to save the output in a [HTML file](https://github.com/Skyost/Algogo/blob/gh-pages/assets/img/wiki-images/algogo-desktop/html-export.png).
 
 ## Open or save an algorithm
 In the menu bar, click on _File_ and here you can open or save an algorithm. Two formats are currently available :   
@@ -34,3 +34,9 @@ Algogo Desktop now allows you to export your algorithm. You just have to go in _
 * To [Java](https://gist.github.com/Skyost/bec7d4704b12b1622849#file-infiniteloop-agg-java).
 * To [JavaScript](https://gist.github.com/Skyost/bec7d4704b12b1622849#file-infiniteloop-agg-js).
 * To [PHP](https://gist.github.com/Skyost/bec7d4704b12b1622849#file-infiniteloop-agg-php).
+
+## Using functions
+Algogo is using Heartbeat to evaluate mathematical and boolean expressions. Therefore, its functions (and [operators](https://github.com/Skyost/Heartbeat#supported-operators)) are available. You can enter it when you assign a value to a variable or when the user is prompted to enter a variable for example.
+
+![The console](https://github.com/Skyost/Algogo/blob/gh-pages/assets/img/wiki-images/algogo-desktop/functions-0.png)
+![The console](https://github.com/Skyost/Algogo/blob/gh-pages/assets/img/wiki-images/algogo-desktop/functions-1.png)
