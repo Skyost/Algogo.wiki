@@ -10,7 +10,7 @@ First, you have to create an instance of `Algorithm` :
 
 It will create an algorithm with the title _Title_ and the author _Author_.    
 
-## Add instructions to your algorithm
+## Adding instructions
 Now that it is created, we have to add some instructions to our algorithm !    
 It's simple ! First, create a line :
 
@@ -68,3 +68,19 @@ If you want to debug it, you have to implement `AlgorithmThreadListener` (see ab
 	new AlgoRunnable(algorithm).start();
 
 That's all !
+
+## Translating in other languages
+Maybe the easiest thing to do with Algogo Core. There are currently three language class available : `JavaLanguage`, `JavaScriptLanguage` and `PHPLanguage` (but you can create your own by extending `AlgorithmLanguage`).     
+All you have to do is to instanciate a class that extends `AlgorithmLanguage` and call `toLanguage(...)` :
+
+	algorithm.toLanguage(new PHPLanguage());
+
+This will return an algorithm translated to _PHP_.
+
+## Serialization and deserialization
+Algogo uses JSON and the library [minimal-json](https://github.com/ralfstx/minimal-json) to serialize and deserialize datas. Therefore, you can use `toJSON()` and `fromJSON(...)` :
+
+	String json = algorithm.toJSON();
+	Algorithm clone = Algorithm.fromJSON(json);
+
+A possible use of those methods is reading and saving your algorithm to the Hard Disk Drive.
