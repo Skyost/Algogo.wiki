@@ -6,6 +6,7 @@
 * [Conclusion](https://github.com/Skyost/Algogo/wiki/Basics-of-Algorithms#conclusion)
 
 [**Algogo Desktop**](https://github.com/Skyost/Algogo/wiki/Algogo-Desktop)
+* [What is it ?](https://github.com/Skyost/Algogo/wiki/Algogo-Desktop#what-is-it-)
 * [GUI](https://github.com/Skyost/Algogo/wiki/Algogo-Desktop#gui)
 * [The console](https://github.com/Skyost/Algogo/wiki/Algogo-Desktop#the-console)
 * [Open or save an algorithm](https://github.com/Skyost/Algogo/wiki/Algogo-Desktop#open-or-save-an-algorithm)
