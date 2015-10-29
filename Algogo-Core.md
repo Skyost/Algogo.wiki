@@ -43,3 +43,28 @@ IF | **1** : The condition (≈ Java expression).<br>**2**: A boolean (_true_ if
 ELSE | No argument ! | Must be preceded by an _IF_ ! | `algorithm.getInstructions().addChild(new AlgoLine(Instruction.ELSE))`
 WHILE | **1** : The condition (≈ Java expression). | Runs a specific action while a condition is met. | `algorithm.getInstructions().addChild(new AlgoLine(Instruction.WHILE, "variable == 10"))`
 FOR | **1** : The variable.<br>**2** : Initial value.<br>**3** : End value. | Repeats an action known number of times. | `algorithm.getInstructions().addChild(new AlgoLine(Instruction.FOR, "variable", "0", "10"))`
+
+## Listeners
+Algogo Core allows its users to listen what is done through listeners. There are two types of listeners :
+
+### Algorithm Options Listeners
+You have to implement `AlgorithmOptionsListener`. Two methods are available :
+* `titleChanged(algorithm, title, newTitle)` : Called when `algorithm` change its `title` to `newTitle`.
+* `authorChanged(algorithm, author, newAuthor)` : Called when `algorithm` change its `author` to `newAuthor`.
+
+If you return _false_, in one of those methods, the changes will be cancelled.
+
+### Algorithm Thread Listeners
+You have to implement `AlgorithmThreadListener`. Five methods are available :
+* `threadLaunched(runnable)` : Called when an `AlgoRunnable` (see below for documentation) is launched.
+* `lineOutputed(runnable, line, lineBreak)` : Called when a `line` is outputed and if it should have a `lineBreak`.
+* `actionRequired(runnable, line, value)` : If an action is required from the `line` (which has a `value` in case of `READ_VARIABLE`). You must return something (an user input for example).
+* `lineExecuted(runnable, line, before)` : Called when a `line` is or has been executed (check the value of `before`).
+* `threadInterrupted(runnable, ex)` : Called when an `AlgoRunnable` is interrupted. There may be an `ex`.
+
+## Run and debug your algorithm
+If you want to debug it, you have to implement `AlgorithmThreadListener` (see above). To run it, create an instance of `AlgoRunnable` and call `run()` or `start()` (this one will call `run()` in a new Thread) :
+
+	new AlgoRunnable(algorithm).start();
+
+That's all !
