@@ -53,3 +53,9 @@ Algogo is using Heartbeat to evaluate mathematical and boolean expressions. Ther
 
 ![The console](https://github.com/Skyost/Algogo/blob/gh-pages/assets/img/wiki-images/algogo-desktop/functions-0.png)
 ![The console](https://github.com/Skyost/Algogo/blob/gh-pages/assets/img/wiki-images/algogo-desktop/functions-1.png)
+
+As of v0.2.2, a function picker is available. You can click on this button ![Function Picker Button](https://github.com/Skyost/Algogo/blob/gh-pages/assets/img/wiki-images/algogo-desktop/function-picker-button.png) to display a function picker (available on text field where you can enter mathematical expressions) :
+
+![Function Picker Button](https://github.com/Skyost/Algogo/blob/gh-pages/assets/img/wiki-images/algogo-desktop/function-picker.png)
+
+Double-click on a function and it will be integrated to your current expression.
