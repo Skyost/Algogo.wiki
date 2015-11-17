@@ -26,3 +26,7 @@
 * [Commands](https://github.com/Skyost/Algogo/wiki/Algogo-Bukkit#commands)
 * [Configuration](https://github.com/Skyost/Algogo/wiki/Algogo-Bukkit#configuration)
 * [BukkitDev Page](https://github.com/Skyost/Algogo/wiki/Algogo-Bukkit#bukkitdev-page)
+
+[**Algogo Mobile**](https://github.com/Skyost/Algogo/wiki/Algogo-Mobile)
+* [Interface](https://github.com/Skyost/Algogo/wiki/Algogo-Mobile#interface)
+* [Add a line](https://github.com/Skyost/Algogo/wiki/Algogo-Mobile#add-a-line)
