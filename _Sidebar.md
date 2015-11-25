@@ -6,6 +6,7 @@
 * [Conclusion](https://github.com/Skyost/Algogo/wiki/Basics-of-Algorithms#conclusion)
 
 [**Algogo Core**](https://github.com/Skyost/Algogo/wiki/Algogo-Core)
+* [Include it](https://github.com/Skyost/Algogo/wiki/Algogo-Core#include-it)
 * [Create an algorithm](https://github.com/Skyost/Algogo/wiki/Algogo-Core#create-an-algorithm)
 * [Adding instructions](https://github.com/Skyost/Algogo/wiki/Algogo-Core#adding-instructions)
 * [Listeners](https://github.com/Skyost/Algogo/wiki/Algogo-Core#listeners)
