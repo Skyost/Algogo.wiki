@@ -3,6 +3,30 @@ Algogo Core is hearth of Algogo. It allows you to create, debug and even transla
 
 **Disclaimer** : This page is for developpers only. You would not be able to follow if you are not a Java Developper.
 
+## Include it
+Feel free to include the [AlgogoCore JAR](https://drone.io/github.com/Skyost/Algogo/files) or the Maven artifact :
+````xml
+<repositories>
+    <repository>
+        <id>AlgogoCore-repo</id>
+        <url>https://raw.github.com/Skyost/Algogo/mvn-repo/</url>
+        <snapshots>
+            <enabled>true</enabled>
+            <updatePolicy>always</updatePolicy>
+        </snapshots>
+    </repository>
+</repositories>
+
+<dependencies>
+    <dependency>
+        <groupId>fr.skyost.algo.core</groupId>
+        <artifactId>AlgogoCore</artifactId>
+        <version>0.3.2</version>
+    </dependency>
+</dependencies>
+````
+[![Build Status](https://drone.io/github.com/Skyost/Algogo/status.png)](https://drone.io/github.com/Skyost/Algogo/latest)
+
 ## Create an algorithm
 First, you have to create an instance of `Algorithm` :
 
