@@ -13,6 +13,7 @@
 * [Run and debug your algorithm](https://github.com/Skyost/Algogo/wiki/Algogo-Core#run-and-debug-your-algorithm)
 * [Translating in other languages](https://github.com/Skyost/Algogo/wiki/Algogo-Core#translating-in-other-languages)
 * [Serialization and deserialization](https://github.com/Skyost/Algogo/wiki/Algogo-Core#serialization-and-deserialization)
+* [Save your algorithm](https://github.com/Skyost/Algogo/wiki/Algogo-Core#save-your-algorithm)
 
 [**Algogo Desktop**](https://github.com/Skyost/Algogo/wiki/Algogo-Desktop)
 * [What is it ?](https://github.com/Skyost/Algogo/wiki/Algogo-Desktop#what-is-it-)
