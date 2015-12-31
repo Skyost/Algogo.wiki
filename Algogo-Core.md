@@ -4,27 +4,7 @@ Algogo Core is hearth of Algogo. It allows you to create, debug and even transla
 **Disclaimer** : This page is for developpers only. You would not be able to follow if you are not a Java Developper.
 
 ## Include it
-Feel free to include the [AlgogoCore JAR](https://drone.io/github.com/Skyost/Algogo/files) or the Maven artifact :
-````xml
-<repositories>
-    <repository>
-        <id>AlgogoCore-repo</id>
-        <url>https://raw.github.com/Skyost/Algogo/mvn-repo/</url>
-        <snapshots>
-            <enabled>true</enabled>
-            <updatePolicy>always</updatePolicy>
-        </snapshots>
-    </repository>
-</repositories>
-
-<dependencies>
-    <dependency>
-        <groupId>fr.skyost.algo.core</groupId>
-        <artifactId>AlgogoCore</artifactId>
-        <version>0.3.2</version>
-    </dependency>
-</dependencies>
-````
+Feel free to include the [AlgogoCore JAR](https://drone.io/github.com/Skyost/Algogo/files) or the Maven artifact (code [here](https://github.com/Skyost/Algogo/tree/core#developers)).
 [![Build Status](https://drone.io/github.com/Skyost/Algogo/status.png)](https://drone.io/github.com/Skyost/Algogo/latest)
 
 ## Create an algorithm
@@ -94,7 +74,7 @@ If you want to debug it, you have to implement `AlgorithmThreadListener` (see ab
 That's all !
 
 ## Translating in other languages
-Maybe the easiest thing to do with Algogo Core. There are currently three language class available : `JavaLanguage`, `JavaScriptLanguage` and `PHPLanguage` (but you can create your own by extending `AlgorithmLanguage`).     
+Maybe the easiest thing to do with Algogo Core. There are currently three language class available : `JavaLanguage`, `JavaScriptLanguage` and `PHPLanguage` (but you can create your own by extending `AlgorithmLanguage`). All of these classes are available in `AlgorithmLanguage.DEFAULT_LANGUAGES`.    
 All you have to do is to instanciate a class that extends `AlgorithmLanguage` and call `toLanguage(...)` :
 
 	algorithm.toLanguage(new PHPLanguage());
@@ -108,3 +88,14 @@ Algogo uses JSON and the library [minimal-json](https://github.com/ralfstx/minim
 	Algorithm clone = Algorithm.fromJSON(json);
 
 A possible use of those methods is reading and saving your algorithm to the Hard Disk Drive.
+
+## Save your algorithm
+Algogo Core comes with some default file formats (located in `AlgorithmFileFormat.DEFAULT_FORMATS`, you can extend `AlgorithmFileFormat` to create your own). `Algorithm` class has two methods for loading or writing it in a file : `loadFromFile(path or file[, extension])` and `saveToFile(path or fileReference, extension)`    
+Here is a possible implementation used to save your algorithm :    
+
+	File file = new File("C:" + File.separator + "test.agg");
+	algorithm.saveToFile(new AtomicReference<File>(file), AlgorithmFileFormat.DEFAULT_FORMATS[0]); // Save it in the default .agg format.
+
+And to open it :
+
+	algorithm.loadFromFile(file); // No need to specify the format, because the path ends with the correct extension (.agg).
