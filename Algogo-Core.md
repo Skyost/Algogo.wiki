@@ -63,7 +63,7 @@ You have to implement `AlgorithmThreadListener`. Five methods are available :
 * `threadLaunched(runnable)` : Called when an `AlgoRunnable` (see below for documentation) is launched.
 * `lineOutputed(runnable, line, lineBreak)` : Called when a `line` is outputed and if it should have a `lineBreak`.
 * `actionRequired(runnable, line, value)` : If an action is required from the `line` (which has a `value` in case of `READ_VARIABLE`). You must return something (an user input for example).
-* `lineExecuted(runnable, line, before)` : Called when a `line` is or has been executed (check the value of `before`).
+* `lineExecuted(runnable, line, lineNumber, before)` : Called when a `line` is or has been executed (check the value of `before`).
 * `threadInterrupted(runnable, ex)` : Called when an `AlgoRunnable` is interrupted. There may be an `ex`.
 
 ## Run and debug your algorithm
