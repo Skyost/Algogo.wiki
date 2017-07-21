@@ -40,8 +40,8 @@ Instruction | Arguments | What it does | Example
 ------------|-----------|--------------|---------
 CREATE_VARIABLE | **1** : The name.<br>**2** : The type (0 for _String_, 1 for _Number_). | Creates a variable. | `algorithm.getVariable().addChild(new AlgoLine(Instruction.CREATE_VARIABLE, "variable", "1"))`
 ASSIGN_VALUE_TO_VARIABLE | **1** : The variable.<br>**2** : The value (can contain functions and variables). | Assigns a value to a variable. | `algorithm.getInstructions().addChild(new AlgoLine(Instruction.ASSIGN_VALUE_TO_VARIABLE, "variable", "10"))`
-SHOW_VARIABLE | **1** : The variable. | Prints a variable | `algorithm.getInstructions().addChild(new AlgoLine(Instruction.SHOW_VARIABLE, "variable"))`
-READ_VARIABLE | **1** : The variable. | Prompts the user to enter the value for a variable (can contain functions and variables). | `algorithm.getInstructions().addChild(new AlgoLine(Instruction.READ_VARIABLE, "variable"))`
+SHOW_VARIABLE | **1** : The variable.<br>**2** : Whether there should be a line break. | Prints a variable | `algorithm.getInstructions().addChild(new AlgoLine(Instruction.SHOW_VARIABLE, "variable"))`
+READ_VARIABLE | **1** : The variable.<br>**2** : The prompt message. | Prompts the user to enter the value for a variable (can contain functions and variables). | `algorithm.getInstructions().addChild(new AlgoLine(Instruction.READ_VARIABLE, "variable"))`
 SHOW_MESSAGE | **1** : The message. | Prints a message. | `algorithm.getInstructions().addChild(new AlgoLine(Instruction.SHOW_MESSAGE, "Hi !"))`
 IF | **1** : The condition (≈ Java expression).<br>**2**: A boolean (_true_ if there is a _ELSE_, _false_ otherwise). | Creates a condition. | `algorithm.getInstructions().addChild(new AlgoLine(Instruction.SHOW_MESSAGE, "variable == 10", "false"))`
 ELSE | No argument ! | Must be preceded by an _IF_ ! | `algorithm.getInstructions().addChild(new AlgoLine(Instruction.ELSE))`
