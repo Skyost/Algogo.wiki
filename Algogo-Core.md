@@ -42,7 +42,7 @@ CREATE_VARIABLE | **1** : The name.<br>**2** : The type (0 for _String_, 1 for _
 ASSIGN_VALUE_TO_VARIABLE | **1** : The variable.<br>**2** : The value (can contain functions and variables). | Assigns a value to a variable. | `algorithm.getInstructions().addChild(new AlgoLine(Instruction.ASSIGN_VALUE_TO_VARIABLE, "variable", "10"))`
 SHOW_VARIABLE | **1** : The variable.<br>**2** : Whether there should be a line break. | Prints a variable | `algorithm.getInstructions().addChild(new AlgoLine(Instruction.SHOW_VARIABLE, "variable"))`
 READ_VARIABLE | **1** : The variable.<br>**2** : The prompt message. | Prompts the user to enter the value for a variable (can contain functions and variables). | `algorithm.getInstructions().addChild(new AlgoLine(Instruction.READ_VARIABLE, "variable"))`
-SHOW_MESSAGE | **1** : The message. | Prints a message. | `algorithm.getInstructions().addChild(new AlgoLine(Instruction.SHOW_MESSAGE, "Hi !"))`
+SHOW_MESSAGE | **1** : The message.<br>**2** : Whether there should be a line break. | Prints a message. | `algorithm.getInstructions().addChild(new AlgoLine(Instruction.SHOW_MESSAGE, "Hi !"))`
 IF | **1** : The condition (≈ Java expression).<br>**2**: A boolean (_true_ if there is a _ELSE_, _false_ otherwise). | Creates a condition. | `algorithm.getInstructions().addChild(new AlgoLine(Instruction.SHOW_MESSAGE, "variable == 10", "false"))`
 ELSE | No argument ! | Must be preceded by an _IF_ ! | `algorithm.getInstructions().addChild(new AlgoLine(Instruction.ELSE))`
 WHILE | **1** : The condition (≈ Java expression). | Runs a specific action while a condition is met. | `algorithm.getInstructions().addChild(new AlgoLine(Instruction.WHILE, "variable == 10"))`
