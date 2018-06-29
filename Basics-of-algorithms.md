@@ -1,4 +1,3 @@
-# Basics of algorithms
 Algogo allows you to create algorithms. But before everything, we need to know what is an algorithm.
 
 ## What is an algorithm ?
