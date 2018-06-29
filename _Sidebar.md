@@ -23,12 +23,6 @@
 * [Export your algorithm](https://github.com/Skyost/Algogo/wiki/Algogo-Desktop#export-your-algorithm)
 * [Using functions](https://github.com/Skyost/Algogo/wiki/Algogo-Desktop#using-functions)
 
-[**Algogo Bukkit**](https://github.com/Skyost/Algogo/wiki/Algogo-Bukkit)
-* [How does it work ?](https://github.com/Skyost/Algogo/wiki/Algogo-Bukkit#how-does-it-work-)
-* [Commands](https://github.com/Skyost/Algogo/wiki/Algogo-Bukkit#commands)
-* [Configuration](https://github.com/Skyost/Algogo/wiki/Algogo-Bukkit#configuration)
-* [BukkitDev Page](https://github.com/Skyost/Algogo/wiki/Algogo-Bukkit#bukkitdev-page)
-
 [**Algogo Mobile**](https://github.com/Skyost/Algogo/wiki/Algogo-Mobile)
 * [Interface](https://github.com/Skyost/Algogo/wiki/Algogo-Mobile#interface)
 * [Add a line](https://github.com/Skyost/Algogo/wiki/Algogo-Mobile#add-a-line)
