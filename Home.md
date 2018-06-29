@@ -1,3 +1,5 @@
+Welcome on Algogo Wiki ! You will find everything you need to begin with Algogo. Feel free to contribute to this wiki and to project.
+
 ## What is Algogo ?
 
 Algogo is an algorithm editor and interpreter. Lightweight and easy to use, it is free and open-source.
