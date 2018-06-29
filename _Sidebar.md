@@ -1,6 +1,6 @@
 # Contents
 
-[**Basics of Algorithms**](https://github.com/Skyost/Algogo/wiki/Basics-of-algorithms)
+[**Basics of algorithms**](https://github.com/Skyost/Algogo/wiki/Basics-of-algorithms)
 * [What is an algorithm ?](https://github.com/Skyost/Algogo/wiki/Basics-of-algorithms#what-is-an-algorithm-)
 * [Statements](https://github.com/Skyost/Algogo/wiki/Basics-of-algorithms#statements)
 * [Conclusion](https://github.com/Skyost/Algogo/wiki/Basics-of-algorithms#conclusion)
