@@ -16,9 +16,8 @@
 * [Save your algorithm](https://github.com/Skyost/Algogo/wiki/Algogo-Core#save-your-algorithm)
 
 [**Algogo Desktop**](https://github.com/Skyost/Algogo/wiki/Algogo-Desktop)
-* [What is it ?](https://github.com/Skyost/Algogo/wiki/Algogo-Desktop#what-is-it-)
 * [GUI](https://github.com/Skyost/Algogo/wiki/Algogo-Desktop#gui)
-* [The console](https://github.com/Skyost/Algogo/wiki/Algogo-Desktop#the-console)
+* [Console](https://github.com/Skyost/Algogo/wiki/Algogo-Desktop#the-console)
 * [Open or save an algorithm](https://github.com/Skyost/Algogo/wiki/Algogo-Desktop#open-or-save-an-algorithm)
 * [Export your algorithm](https://github.com/Skyost/Algogo/wiki/Algogo-Desktop#export-your-algorithm)
 * [Using functions](https://github.com/Skyost/Algogo/wiki/Algogo-Desktop#using-functions)
