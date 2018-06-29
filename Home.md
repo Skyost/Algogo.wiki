@@ -1,22 +1,16 @@
-##What is it ?
-Algogo is an editor and an algorithm interpreter. Lightweight and easy to use, it is free and open-source.
+## What is Algogo ?
 
-## Why "Desktop" ? What is "Core" or "Bukkit" ?
-* **Algogo Desktop** is the desktop implementation of Algogo.    
-You can use it on a computer and it is cross-platform (Windows, OS X, Linux, ...) : it can be executed on every computer that can hold Java.    
-As a "classic" user, you may be interested by this version.
+Algogo is an algorithm editor and interpreter. Lightweight and easy to use, it is free and open-source.
+There are three versions of Algogo :
+ 
+ * **Desktop :** "Classic" version. Allows to edit and run algorithms on Windows, Mac and Linux.
+ * **Mobile :** A mobile version of Algogo. Currently only available for Android devices.
+ * **Core :** Core of Algogo. Allows to evaluate mathematical expressions, run algorithms, ...
+ 
+## Documentation
 
-* **Algogo Core** is the heart of Algogo.     
-It contains all features to manipulate algorithms.   
-As a developer, you may be interested by this version.
+To access the documentation for your version of Algogo, please check the sidebar on your right or use the following links :
 
-* **Algogo Bukkit** is the Bukkit implementation of Algogo.   
-It is used to run and debug algorithms directly on your server.    
-As a Minecraft server owner, you may be interested by this version.
-
-* **Algogo Mobile** is the Android implementation of Algogo.    
-Completely adapted for mobile, it is lightweight and lovely designed for your smartphone.    
-As an Android smartphone user, you may be interested by this version.
-
-## More informations and downloads
-Check the sidebar (on your right) and the website [here](http://www.algogo.xyz/).
+* [Algogo Desktop](https://github.com/Skyost/Algogo/wiki/Algogo-Desktop).
+* [Algogo Mobile](https://github.com/Skyost/Algogo/wiki/Algogo-Mobile).
+* [Algogo Core](https://github.com/Skyost/Algogo/wiki/Algogo-Core).
