@@ -3,7 +3,7 @@ Here is the documentation of Algogo Desktop. You need to know the [Basics of alg
 ## GUI
 Here is the software's GUI :
 
-![Algogo Desktop GUI](https://github.com/Skyost/Algogo/blob/gh-pages/assets/img/wiki-images/algogo-desktop/gui.png)
+![Algogo Desktop GUI](https://github.com/Skyost/Algogo/blob/master/docs/assets/img/wiki/algogo-desktop/gui.png)
 
 Color      | Description
 -----------|----------------------------------------------------------------------------------------------------
@@ -15,11 +15,11 @@ Color      | Description
 ## Console
 Here is the Algogo Desktop console :
 
-![Console](https://github.com/Skyost/Algogo/blob/gh-pages/assets/img/wiki-images/algogo-desktop/console.png)
+![Console](https://github.com/Skyost/Algogo/blob/master/docs/assets/img/wiki/algogo-desktop/console.png)
 
 * The button **Run** allows you to interpret the algorithm.
 * If you tick the checkbox, the console will automatically scroll down to the last character.
-* The **Save output...** button allows you to save the output in a [HTML file](https://github.com/Skyost/Algogo/blob/gh-pages/assets/img/wiki-images/algogo-desktop/html-export.png).
+* The **Save output...** button allows you to save the output in a [HTML file](https://github.com/Skyost/Algogo/blob/master/docs/assets/img/wiki/algogo-desktop/html-export.png).
 
 ## Open or save an algorithm
 In the menu bar, click on _File_ and here you can open or save an algorithm. One format is currently available : **agg2** (the previous ones, **agg** and **aggc** are deprecated).
@@ -32,18 +32,18 @@ Algogo Desktop now allows you to export your algorithm. You just have to go in _
 ## Using functions
 Algogo is using Algogo Core to evaluate mathematical and boolean expressions. To get a list of available operators, constants and functions, please go [here](https://github.com/Skyost/Algogo/wiki#expression-evaluation). You can enter it when you assign a value to a variable or when the user is prompted to enter the value of a variable.
 
-![The console](https://github.com/Skyost/Algogo/blob/gh-pages/assets/img/wiki-images/algogo-desktop/functions-0.png)
-![The console](https://github.com/Skyost/Algogo/blob/gh-pages/assets/img/wiki-images/algogo-desktop/functions-1.png)
+![The console](https://github.com/Skyost/Algogo/blob/master/docs/assets/img/wiki/algogo-desktop/functions-0.png)
+![The console](https://github.com/Skyost/Algogo/blob/master/docs/assets/img/wiki/algogo-desktop/functions-1.png)
 
-As of Algogo Desktop **v0.2.2**, a function picker is available. Click on this button ![Function Picker Button](https://github.com/Skyost/Algogo/blob/gh-pages/assets/img/wiki-images/algogo-desktop/function-picker-button.png) to display it (available on text fields where you are allowed to enter mathematical expressions) :
+As of Algogo Desktop **v0.2.2**, a function picker is available. Click on this button ![Function Picker Button](https://github.com/Skyost/Algogo/blob/master/docs/assets/img/wiki/algogo-desktop/function-picker-button.png) to display it (available on text fields where you are allowed to enter mathematical expressions) :
 
-![Function Picker Button](https://github.com/Skyost/Algogo/blob/gh-pages/assets/img/wiki-images/algogo-desktop/function-picker.png)
+![Function Picker Button](https://github.com/Skyost/Algogo/blob/master/docs/assets/img/wiki/algogo-desktop/function-picker.png)
 
 ## Free edition of algorithms
 
 It is possible to directly edit the code of your algorithms without having to use the algorithm tree. To do that, go to _Edit_ and click on _Free edition_ :
 
-![Free edition](https://github.com/Skyost/Algogo/blob/gh-pages/assets/img/wiki-images/algogo-desktop/free-edition.png)
+![Free edition](https://github.com/Skyost/Algogo/blob/master/docs/assets/img/wiki/free-edition.png)
 
 Be warned ! You must enter valid input if you want to go back to the algorithm tree. Another thing to know is that algorithm credits (title and author) are not supported in free edition.
 
