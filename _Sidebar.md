@@ -21,6 +21,7 @@
 * [Open or save an algorithm](https://github.com/Skyost/Algogo/wiki/Algogo-Desktop#open-or-save-an-algorithm)
 * [Export your algorithm](https://github.com/Skyost/Algogo/wiki/Algogo-Desktop#export-your-algorithm)
 * [Using functions](https://github.com/Skyost/Algogo/wiki/Algogo-Desktop#using-functions)
+* [Free edition of algorithms](https://github.com/Skyost/Algogo/wiki/Algogo-Core#free-edition-of-algorithms)
 
 [**Algogo Mobile**](https://github.com/Skyost/Algogo/wiki/Algogo-Mobile)
 * [Interface](https://github.com/Skyost/Algogo/wiki/Algogo-Mobile#interface)
