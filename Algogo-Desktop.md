@@ -1,4 +1,3 @@
-# Algogo Desktop
 Here is the documentation of Algogo Desktop. You need to know the [Basics of algorithms](https://github.com/Skyost/Algogo/wiki/Basics-of-Algorithms) before continuing further.
 
 ## GUI
