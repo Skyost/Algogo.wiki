@@ -1,9 +1,9 @@
 # Contents
 
-[**Basics of Algorithms**](https://github.com/Skyost/Algogo/wiki/Basics-of-Algorithms)
-* [What is an algorithm ?](https://github.com/Skyost/Algogo/wiki/Basics-of-Algorithms#what-is-an-algorithm-)
-* [Instructions](https://github.com/Skyost/Algogo/wiki/Basics-of-Algorithms#instructions)
-* [Conclusion](https://github.com/Skyost/Algogo/wiki/Basics-of-Algorithms#conclusion)
+[**Basics of Algorithms**](https://github.com/Skyost/Algogo/wiki/Basics-of-algorithms)
+* [What is an algorithm ?](https://github.com/Skyost/Algogo/wiki/Basics-of-algorithms#what-is-an-algorithm-)
+* [Statements](https://github.com/Skyost/Algogo/wiki/Basics-of-algorithms#statements)
+* [Conclusion](https://github.com/Skyost/Algogo/wiki/Basics-of-algorithms#conclusion)
 
 [**Algogo Core**](https://github.com/Skyost/Algogo/wiki/Algogo-Core)
 * [Include it](https://github.com/Skyost/Algogo/wiki/Algogo-Core#include-it)
