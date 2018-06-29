@@ -15,7 +15,34 @@ To access the documentation for your version of Algogo, please check the sidebar
 * [Algogo Mobile](https://github.com/Skyost/Algogo/wiki/Algogo-Mobile).
 * [Algogo Core](https://github.com/Skyost/Algogo/wiki/Algogo-Core).
 
-## Supported constants and functions
+## Expression evaluation
+
+Here is a little guide on available constants, operators and functions available in Algogo.
+
+### Supported operators
+
+Here is a list of supported number operators :
+
+* **+** ([_PLUS_](https://en.wikipedia.org/wiki/Plus_and_minus_signs))
+* **-** ([_MINUS_](https://en.wikipedia.org/wiki/Plus_and_minus_signs))
+* **\*** ([_TIMES_](https://en.wikipedia.org/wiki/Multiplication_sign))
+* **/** ([_OBELUS_](https://en.wikipedia.org/wiki/Obelus))
+* **%** ([_MODULO_](https://en.wikipedia.org/wiki/Modulo_operation))
+* **^** ([_POWER_](https://en.wikipedia.org/wiki/Exponentiation))
+
+And here is a list of supported boolean operators :
+
+* **==** ([_EQUALS TO_](https://en.wikipedia.org/wiki/Equals_sign))
+* **!=** ([_NOT EQUALS TO_](https://en.wikipedia.org/wiki/Equals_sign#Not_equal))
+* **<** ([_LESS THAN_](https://en.wikipedia.org/wiki/Less-than_sign)
+* **<=** ([_LESS OR EQUALS THAN_](https://en.wikipedia.org/wiki/Less-than_sign#Less-than_sign_plus_equals_sign))
+* **>** ([_GREATER THAN_](https://en.wikipedia.org/wiki/Greater-than_sign))
+* **>=** ([_GREATER OR EQUALS THAN_](https://en.wikipedia.org/wiki/Greater-than_sign#Greater-than_sign_with_equals_sign))
+* **&&** ([_AND_](https://en.wikipedia.org/wiki/Boolean_algebra#Basic_operations))
+* **||** ([_OR_](https://en.wikipedia.org/wiki/Boolean_algebra#Basic_operations))
+* **!** ([_NOT_](https://en.wikipedia.org/wiki/Negation#Programming))
+
+### Supported constants and functions
 
 Here is a list of supported constants :
 
