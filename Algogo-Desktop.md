@@ -43,7 +43,7 @@ As of Algogo Desktop **v0.2.2**, a function picker is available. Click on this b
 
 It is possible to directly edit the code of your algorithms without having to use the algorithm tree. To do that, go to _Edit_ and click on _Free edition_ :
 
-![Free edition](https://github.com/Skyost/Algogo/blob/master/docs/assets/img/wiki/free-edition.png)
+![Free edition](https://github.com/Skyost/Algogo/blob/master/docs/assets/img/wiki/algogo-desktop/free-edition.png)
 
 Be warned ! You must enter valid input if you want to go back to the algorithm tree. Another thing to know is that algorithm credits (title and author) are not supported in free edition.
 
