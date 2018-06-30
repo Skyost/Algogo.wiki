@@ -23,5 +23,5 @@
 * [Using variables](https://github.com/Skyost/Algogo/wiki/Algogo-Core#using-variables)
 * [Using functions](https://github.com/Skyost/Algogo/wiki/Algogo-Core#using-functions)
 * [Creating algorithms](https://github.com/Skyost/Algogo/wiki/Algogo-Core#creating-algorithms)
-* [Translate algorithms](https://github.com/Skyost/Algogo/wiki/Algogo-Core#translate-algorithms)
+* [Translating algorithms](https://github.com/Skyost/Algogo/wiki/Algogo-Core#translating-algorithms)
 * [Parsing algorithms](https://github.com/Skyost/Algogo/wiki/Algogo-Core#parsing-algorithms)
