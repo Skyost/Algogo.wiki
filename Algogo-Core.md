@@ -1,4 +1,4 @@
-Algogo Core is the hearth of Algogo. It allows you to create, debug and even translate your algorithms ! You can also use it to parse and evaluate mathematical expressions.
+Algogo Core is the heart of Algogo. It allows you to create, debug and even translate your algorithms ! You can also use it to parse and evaluate mathematical expressions.
 
 ## Include it
 
