@@ -79,7 +79,7 @@ while n < 10:
 */
 ```
 
-## Parrsing algorithms
+## Parsing algorithms
 
 It is possible to parse algorithms in order to evaluate them. We are first going to talk about the Algogo language.
 
