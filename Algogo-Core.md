@@ -63,7 +63,7 @@ algorithm.evaluate(null, (source, message) -> System.out.println(message));
 
 As you can see, we have created a little loop that is going to be evaluated while _n < 10_.
 
-## Translate algorithms
+## Translating algorithms
 
 Let's take the algorithm we have just created :
 
