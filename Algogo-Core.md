@@ -1,94 +1,158 @@
-# Algogo Core
-Algogo Core is hearth of Algogo. It allows you to create, debug and even translate your algorithms !
-
-**Disclaimer** : This page is for developpers only. You would not be able to follow if you are not a Java Developper.
+Algogo Core is the hearth of Algogo. It allows you to create, debug and even translate your algorithms ! You can also use it to parse and evaluate mathematical expressions.
 
 ## Include it
-Feel free to include the [AlgogoCore JAR](https://drone.io/github.com/Skyost/Algogo/files) or the Maven artifact (code [here](https://github.com/Skyost/Algogo/tree/core#developers)).
-[![Build Status](https://drone.io/github.com/Skyost/Algogo/status.png)](https://drone.io/github.com/Skyost/Algogo/latest)
 
-## Create an algorithm
-First, you have to create an instance of `Algorithm` :
+_Soon on JitPack._
 
-	Algorithm algorithm = new Algorithm("Title", "Author");
+## Evalute an expression
 
-It will create an algorithm with the title _Title_ and the author _Author_.    
+It is pretty easy to parse and evaluate a given expression. Let's say we want to get the result of _2 + 2_ :
 
-## Adding instructions
-Now that it is created, we have to add some instructions to our algorithm !    
-It's simple ! First, create a line :
+```java
+String expression = "2 + 2";
+ExpressionEvaluator evaluator = new ExpressionEvaluator();
+System.out.println("Result of " + expression + " : " + evaluator.evaluate(Expression.parse(expression)).getValue()); // Result of 2 + 2 : 4
+```
 
-	AlgoLine line = new AlgoLine(Instruction.CREATE_VARIABLE, "MyVar", "0");
+## Using variables
 
-And add it to your algorithm :
+Okay, now let's use variables :
 
-	algorithm.getVariable().addChild(line);
+```java
+String expression = "4 * var";
+ExpressionEvaluator evaluator = new ExpressionEvaluator();
+evaluator.putVariable(new Variable("var", VariableType.NUMBER, new BigDecimal("20")));
+System.out.println("Result of " + expression + " : " + evaluator.evaluate(Expression.parse(expression)).getValue()); // Result of 4 * var : 80
+```
 
-It works in the same way for conditions !
+## Using functions
 
-	AlgoLine instructions = algorithm.getInstructions();
-	AlgoLine iff = new AlgoLine(Instruction.IF, "MyVar == 0", "true");
-	iff.addChild(new AlgoLine(Instruction.SHOW_MESSAGE, "MyVar is equal to 0 !"));
-	AlgoLine elsee = new AlgoLine(Instruction.ELSE);
-	elsee.addChild(new AlgoLine(Instruction.SHOW_MESSAGE, "MyVar is not equal to 0 !"));
-	instructions.addChild(iff);
-	instructions.addChild(elsee);
+It is also possible to use custom functions. Here is an example :
 
-Here are the instructions, the arguments, how to add them and what they do :
+```java
+String expression = "EVEN(2)";
+ExpressionEvaluator evaluator = new ExpressionEvaluator();
+evaluator.putFunction(new Function("EVEN") {
 
-Instruction | Arguments | What it does | Example
-------------|-----------|--------------|---------
-CREATE_VARIABLE | **1** : The name.<br>**2** : The type (0 for _String_, 1 for _Number_). | Creates a variable. | `algorithm.getVariable().addChild(new AlgoLine(Instruction.CREATE_VARIABLE, "variable", "1"))`
-ASSIGN_VALUE_TO_VARIABLE | **1** : The variable.<br>**2** : The value (can contain functions and variables). | Assigns a value to a variable. | `algorithm.getInstructions().addChild(new AlgoLine(Instruction.ASSIGN_VALUE_TO_VARIABLE, "variable", "10"))`
-SHOW_VARIABLE | **1** : The variable.<br>**2** : Whether there should be a line break. | Prints a variable | `algorithm.getInstructions().addChild(new AlgoLine(Instruction.SHOW_VARIABLE, "variable"))`
-READ_VARIABLE | **1** : The variable.<br>**2** : The prompt message. | Prompts the user to enter the value for a variable (can contain functions and variables). | `algorithm.getInstructions().addChild(new AlgoLine(Instruction.READ_VARIABLE, "variable"))`
-SHOW_MESSAGE | **1** : The message.<br>**2** : Whether there should be a line break. | Prints a message. | `algorithm.getInstructions().addChild(new AlgoLine(Instruction.SHOW_MESSAGE, "Hi !"))`
-IF | **1** : The condition (≈ Java expression).<br>**2**: A boolean (_true_ if there is a _ELSE_, _false_ otherwise). | Creates a condition. | `algorithm.getInstructions().addChild(new AlgoLine(Instruction.SHOW_MESSAGE, "variable == 10", "false"))`
-ELSE | No argument ! | Must be preceded by an _IF_ ! | `algorithm.getInstructions().addChild(new AlgoLine(Instruction.ELSE))`
-WHILE | **1** : The condition (≈ Java expression). | Runs a specific action while a condition is met. | `algorithm.getInstructions().addChild(new AlgoLine(Instruction.WHILE, "variable == 10"))`
-FOR | **1** : The variable.<br>**2** : Initial value.<br>**3** : End value. | Repeats an action known number of times. | `algorithm.getInstructions().addChild(new AlgoLine(Instruction.FOR, "variable", "0", "10"))`
+	@Override
+	public Atom evaluate(EvaluationContext context, Atom... arguments) {
+		if(arguments.length == 0 || !NumberAtom.hasNumberType(arguments[0])) {
+			return NumberAtom.ZERO;
+		}
+		return new BooleanValue(leftNumber.remainder(new BigDecimal("2"), context.getMathContext()).equals(BooleanAtom.TRUE));
+	}
 
-## Listeners
-Algogo Core allows its users to listen what is done through listeners. There is only one type of listener :
+});
+System.out.println("Is 2 even ? " + (evaluator.evaluate(Expression.parse(expression)).getValue().equals(BooleanAtom.TRUE) ? "Yes" : "No")); // Is 2 even ? Yes
+```
 
-### Algorithm Thread Listeners
-You have to implement `AlgorithmThreadListener`. Five methods are available :
-* `threadLaunched(runnable)` : Called when an `AlgoRunnable` (see below for documentation) is launched.
-* `lineOutputed(runnable, line, lineBreak)` : Called when a `line` is outputed and if it should have a `lineBreak`.
-* `readVariable(runnable, line, value)` : When the user needs to input the value of a variable (you can check the content of `line` if you want the variable's name and the value of `value` if you want the variable's type / the variable's current value).
-* `lineExecuted(runnable, line, lineNumber, before)` : Called when a `line` is or has been executed (check the value of `before`).
-* `threadInterrupted(runnable, ex)` : Called when an `AlgoRunnable` is interrupted. There may be an `ex`.
+## Creating algorithms
+Right, we have seen how to evaluate expressions, now it's time to truely unleash the power of Algogo. Let's start with an example :
 
-## Run and debug your algorithm
-If you want to debug it, you have to implement `AlgorithmThreadListener` (see above). To run it, create an instance of `AlgoRunnable` and call `run()` or `start()` (this one will call `run()` in a new Thread) :
+```java
+Algorithm algorithm = new Algorithm("title", "author");
+algorithm.getVariablesBlock().addStatement(new CreateVariableStatement("n", VariableType.NUMBER));
+algorithm.getBeginningBlock().addStatement(new AssignStatement("n", Expression.parse("0")));
 
-	new AlgoRunnable(algorithm).start();
+WhileLoop loop = new WhileLoop(Expression.parse("n < 10"));
+loop.addStatements(new PrintVariableStatement("n", "Value of n : ", true), new AssignStatement("n", Expression.parse("n <- n + 1")));
 
-That's all !
+algorithm.getBeginningBlock().addStatement(loop);
+algorithm.evaluate(null, (source, message) -> System.out.println(message));
+```
 
-## Translating in other languages
-Maybe the easiest thing to do with Algogo Core. There are currently three language class available : `JavaLanguage`, `JavaScriptLanguage` and `PHPLanguage` (but you can create your own by extending `AlgorithmLanguage`). All of these classes are available in `AlgorithmLanguage.DEFAULT_LANGUAGES`.    
-All you have to do is to instanciate a class that extends `AlgorithmLanguage` and call `toLanguage(...)` :
+As you can see, we have created a little loop that is going to be evaluated while _n < 10_.
 
-	algorithm.toLanguage(new PHPLanguage());
+## Translate algorithms
 
-This will return an algorithm translated to _PHP_.
+Let's take the algorithm we have just created :
 
-## Serialization and deserialization
-Algogo uses JSON and the library [minimal-json](https://github.com/ralfstx/minimal-json) to serialize and deserialize datas. Therefore, you can use `toJSON()` and `fromJSON(...)` :
+```java
+Algorithm algorithm = ...
+algorithm.toLanguage(new PythonLanguage());
 
-	String json = algorithm.toJSON();
-	Algorithm clone = Algorithm.fromJSON(json);
+/*
+n = 0;
+while n < 10:
+	print("Value of n : ");
+	print(n);
+*/
+```
 
-A possible use of those methods is reading and saving your algorithm to the Hard Disk Drive.
+## Parrsing algorithms
 
-## Save your algorithm
-Algogo Core comes with some default file formats (located in `AlgorithmFileFormat.DEFAULT_FORMATS`, you can extend `AlgorithmFileFormat` to create your own). `Algorithm` class has two methods for loading or writing it in a file : `loadFromFile(path or file[, extension])` and `saveToFile(path or fileReference, extension)`    
-Here is a possible implementation used to save your algorithm :    
+It is possible to parse algorithms in order to evaluate them. We are first going to talk about the Algogo language.
 
-	File file = new File("C:" + File.separator + "test.agg");
-	algorithm.saveToFile(new AtomicReference<File>(file), AlgorithmFileFormat.DEFAULT_FORMATS[0]); // Save it in the default .agg format.
+### Algogo language
 
-And to open it :
+#### Root blocks
 
-	algorithm.loadFromFile(file); // No need to specify the format, because the path ends with the correct extension (.agg).
+There are three root blocks : `VARIABLES`, `BEGINNING` and `END`. It is simple : in `VARIABLES` you declare all your variables. In `BEGINNING` you put your algorithm execution. `END` represents the end of the algorithm. For example :
+
+```
+VARIABLES
+	a : NUMBER
+BEGINNING
+	PRINT_VARIABLE a "Here is the value of a : "
+END
+```
+
+As you can see, indentation is very important in Algogo.
+
+#### List of simple statements
+
+Here is a list of all one line statements in Algogo :
+
+* `identifier : type` : **Variable declaration**. Identifier must be unique and must start with a letter. Type must be either `NUMBER` or `STRING`.
+* `identifier <- value` : **Assignment**.  Value must be a valid expression.
+* `PRINT "message"` : **Prints a message**. Append `NLB` at the end if you do not want a line break.
+* `PRINT_VARIABLE identifier "message"` : **Prints a variable with a message**. `message` is optional. Append `NLB` at the end if you do not want a line break.
+* `PROMPT identifier "message"` : **Prompts the user to enter the value of a variable**. `message` is optional. Append `NLB` at the end if you do not want a line break.
+* `// Comment.` : **One-line comment**.
+* `/* Comment. */` : **Multi-line comment**.
+
+#### List of block statements
+
+Here is a list of all block statements in Algogo :
+
+* `IF condition THEN` : **IF block**. Condition must be a valid expression.
+* `ELSE` : **ELSE block**. Must be added after an `IF` block.
+* `WHILE condition DO` : **WHILE block**. Condition must be a valid expression.
+* `FOR identifier FROM value TO value DO` : **FOR block**. Values must be valid expressions.
+
+#### Algorithm examples
+
+Here is a little example using what we have seen previously :
+
+```
+VARIABLES
+	a : NUMBER
+BEGINNING
+	INPUT a
+	PRINT "You have entered " NLB
+	IF a == 0 THEN
+		PRINT "zero !"
+	ELSE
+		PRINT "a non-zero value !"
+END
+```
+
+### Parsing algorithms
+
+It is pretty easy to parse an algorithm :
+
+```java
+try {
+	Scanner scanner = new Scanner(System.in);
+	String algorithm = readFile("my_algorithm.agg2");
+	Algorithm algorithm = Algorithm.parse(algorithm);
+	algorithm.evaluate((source, arguments) -> scanner.nextLine(), (source, message) -> System.out.println(message));
+	scanner.close();
+}
+catch(ParseException ex) {
+	// Handle parse exceptions here.
+}
+catch(Exception ex) {
+	// If any other exception occurs (I/O exception ?).
+}
+```
