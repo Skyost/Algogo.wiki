@@ -4,7 +4,51 @@ Algogo Core is the heart of Algogo. It allows you to create, debug and even tran
 
 ## Include it
 
-_Soon on JitPack._
+Feel free to include it with your favorite dependency management system. Remember that Algogo Core needs at least Java 8 to work !
+
+### Gradle
+
+Add the repository :
+
+```gradle
+allprojects {
+	repositories {
+		...
+		maven { url 'https://jitpack.io' }
+	}
+}
+```
+
+And add the dependency :
+
+```gradle
+dependencies {
+	implementation 'eu.skyost.algogo:core:master-SNAPSHOT'
+}
+```
+
+### Maven
+
+Add the repository :
+
+```xml
+<repositories>
+	<repository>
+	    <id>jitpack.io</id>
+	    <url>https://jitpack.io</url>
+	</repository>
+</repositories>
+```
+
+And add the dependency :
+
+```xml
+<dependency>
+	<groupId>eu.skyost.algogo</groupId>
+	<artifactId>core</artifactId>
+	<version>master-SNAPSHOT</version>
+</dependency>
+```
 
 ## Evalute an expression
 
