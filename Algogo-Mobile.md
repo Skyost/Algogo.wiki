@@ -1,5 +1,7 @@
 Here is the documentation of Algogo Mobile. You need to know the Basics of algorithms before continuing further.
 
+**Note :** If you want a list of all available operators, functions and variables, please click [here](https://github.com/Skyost/Algogo/wiki#expression-evaluation).
+
 ## Interface
 Here is the interface :
 
