@@ -1,5 +1,7 @@
 Algogo Core is the heart of Algogo. It allows you to create, debug and even translate your algorithms ! You can also use it to parse and evaluate mathematical expressions.
 
+**Note :** If you want a list of all available operators, functions and variables, please click [here](https://github.com/Skyost/Algogo/wiki#expression-evaluation).
+
 ## Include it
 
 _Soon on JitPack._
