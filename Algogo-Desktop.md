@@ -1,5 +1,7 @@
 Here is the documentation of Algogo Desktop. You need to know the [Basics of algorithms](https://github.com/Skyost/Algogo/wiki/Basics-of-Algorithms) before continuing further.
 
+**Note :** If you want a list of all available operators, functions and variables, please click [here](https://github.com/Skyost/Algogo/wiki#expression-evaluation).
+
 ## GUI
 Here is the software's GUI :
 
