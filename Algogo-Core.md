@@ -57,7 +57,7 @@ It is pretty easy to parse and evaluate a given expression. Let's say we want to
 ```java
 String expression = "2 + 2";
 ExpressionEvaluator evaluator = new ExpressionEvaluator();
-System.out.println("Result of " + expression + " : " + evaluator.evaluate(Expression.parse(expression)).getValue()); // Result of 2 + 2 : 4
+System.out.println("Result of " + expression + " : " + evaluator.evaluate(expression).getValue()); // Result of 2 + 2 : 4
 ```
 
 ## Using variables
@@ -68,7 +68,7 @@ Okay, now let's use variables :
 String expression = "4 * var";
 ExpressionEvaluator evaluator = new ExpressionEvaluator();
 evaluator.putVariable(new Variable("var", VariableType.NUMBER, new BigDecimal("20")));
-System.out.println("Result of " + expression + " : " + evaluator.evaluate(Expression.parse(expression)).getValue()); // Result of 4 * var : 80
+System.out.println("Result of " + expression + " : " + evaluator.evaluate(expression).getValue()); // Result of 4 * var : 80
 ```
 
 ## Using functions
@@ -89,7 +89,7 @@ evaluator.putFunction(new Function("EVEN") {
 	}
 
 });
-System.out.println("Is 2 even ? " + (evaluator.evaluate(Expression.parse(expression)).getValue().equals(BooleanAtom.TRUE) ? "Yes" : "No")); // Is 2 even ? Yes
+System.out.println("Is 2 even ? " + (evaluator.evaluate(expression).getValue().equals(BooleanAtom.TRUE) ? "Yes" : "No")); // Is 2 even ? Yes
 ```
 
 ## Creating algorithms
