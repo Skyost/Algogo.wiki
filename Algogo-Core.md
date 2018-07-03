@@ -169,7 +169,7 @@ Here is a list of all block statements in Algogo :
 * `WHILE condition DO` : **WHILE block**. Condition must be a valid expression.
 * `FOR identifier FROM value TO value DO` : **FOR block**. Values must be valid expressions.
 
-#### Algorithm examples
+#### Algorithm example
 
 Here is a little example using what we have seen previously :
 
