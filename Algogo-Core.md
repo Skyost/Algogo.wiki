@@ -70,7 +70,7 @@ Okay, now let's use variables :
 ```java
 String expression = "4 * var";
 ExpressionEvaluator evaluator = new ExpressionEvaluator();
-evaluator.putVariable(new Variable("var", VariableType.NUMBER, new BigDecimal("20")));
+evaluator.putVariable(new Variable("var", VariableType.NUMBER, new BigDecimal(20)));
 System.out.println("Result of " + expression + " : " + evaluator.evaluate(expression).getValue()); // Result of 4 * var : 80
 ```
 
@@ -88,7 +88,7 @@ evaluator.putFunction(new Function("EVEN") {
 		if(arguments.length == 0 || !NumberAtom.hasNumberType(arguments[0])) {
 			return NumberAtom.ZERO;
 		}
-		return new BooleanValue(leftNumber.remainder(new BigDecimal("2"), context.getMathContext()).equals(BooleanAtom.TRUE));
+		return new BooleanValue(leftNumber.remainder(new BigDecimal(2), context.getMathContext()).equals(BooleanAtom.TRUE));
 	}
 
 });
