@@ -23,7 +23,7 @@ Here is a little guide on available constants, operators and functions available
 
 ### Supported operators
 
-Here is a list of supported number operators :
+Here is a list of supported number operators (or signs) :
 
 * **+** ([_PLUS_](https://en.wikipedia.org/wiki/Plus_and_minus_signs))
 * **-** ([_MINUS_](https://en.wikipedia.org/wiki/Plus_and_minus_signs))
@@ -31,6 +31,8 @@ Here is a list of supported number operators :
 * **/** ([_OBELUS_](https://en.wikipedia.org/wiki/Obelus))
 * **%** ([_MODULO_](https://en.wikipedia.org/wiki/Modulo_operation))
 * **^** ([_POWER_](https://en.wikipedia.org/wiki/Exponentiation))
+* **(** _..._ **)** ([_PARENTHESES_](https://en.wikipedia.org/wiki/Bracket_(mathematics)))
+* **|** _..._ **|** ([_ABSOLUTE VALUE_](https://en.wikipedia.org/wiki/Absolute_value))
 
 And here is a list of supported boolean operators :
 
@@ -40,9 +42,9 @@ And here is a list of supported boolean operators :
 * **<=** ([_LESS OR EQUALS THAN_](https://en.wikipedia.org/wiki/Less-than_sign#Less-than_sign_plus_equals_sign))
 * **>** ([_GREATER THAN_](https://en.wikipedia.org/wiki/Greater-than_sign))
 * **>=** ([_GREATER OR EQUALS THAN_](https://en.wikipedia.org/wiki/Greater-than_sign#Greater-than_sign_with_equals_sign))
-* **&&** ([_AND_](https://en.wikipedia.org/wiki/Boolean_algebra#Basic_operations))
-* **||** ([_OR_](https://en.wikipedia.org/wiki/Boolean_algebra#Basic_operations))
-* **!** ([_NOT_](https://en.wikipedia.org/wiki/Negation#Programming))
+* **&&** (or **AND**) ([_AND_](https://en.wikipedia.org/wiki/Boolean_algebra#Basic_operations))
+* **||** (or **OR**) ([_OR_](https://en.wikipedia.org/wiki/Boolean_algebra#Basic_operations))
+* **!** (or **NOT**) ([_NOT_](https://en.wikipedia.org/wiki/Negation#Programming))
 
 ### Supported constants and functions
 
@@ -57,7 +59,11 @@ And here is a list of supported functions :
 * [**LOG**(_x_)](https://en.wikipedia.org/wiki/Natural_logarithm)
 * [**SQRT**(_x_)](https://en.wikipedia.org/wiki/Square_root)
 * [**ROOT**(_x_, _n_)](https://en.wikipedia.org/wiki/Nth_root)
+* [**ABS**(_number_)](https://en.wikipedia.org/wiki/Absolute_value)
+* [**BERNOULLI**(_index_)](https://en.wikipedia.org/wiki/Bernoulli_number)
 * [**FACTORIAL**(_number_)](https://en.wikipedia.org/wiki/Factorial)
+* **MAX**(_number1_, _number2_, _..._, _numbern_)
+* **MIN**(_number1_, _number2_, _..._, _numbern_)
 * **RANDOM**(_min_, _max_)
 * [**COS**(_x_)](https://en.wikipedia.org/wiki/Trigonometric_functions#Sine,_cosine_and_tangent)
 * [**SIN**(_x_)](https://en.wikipedia.org/wiki/Trigonometric_functions#Sine,_cosine_and_tangent)
