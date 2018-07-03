@@ -4,7 +4,9 @@ Algogo Core is the heart of Algogo. It allows you to create, debug and even tran
 
 ## Include it
 
-Feel free to include it with your favorite dependency management system. Remember that Algogo Core needs at least Java 8 to work !
+Feel free to include it with your favorite dependency management system. Remember that Algogo Core needs at least Java 8 to work ! You have to replace v**x.y.z** by the version provided below :
+
+![JitPack.io](https://jitpack.io/v/eu.skyost/algogo.svg?style=flat-square)
 
 ### Gradle
 
@@ -23,7 +25,7 @@ And add the dependency :
 
 ```gradle
 dependencies {
-	implementation 'eu.skyost.algogo:core:master-SNAPSHOT'
+	implementation 'eu.skyost.algogo:core:vx.y.z'
 }
 ```
 
@@ -46,7 +48,7 @@ And add the dependency :
 <dependency>
 	<groupId>eu.skyost.algogo</groupId>
 	<artifactId>core</artifactId>
-	<version>master-SNAPSHOT</version>
+	<version>vx.y.z</version>
 </dependency>
 ```
 
