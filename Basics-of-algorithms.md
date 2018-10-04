@@ -29,7 +29,7 @@ This instruction allows you to assign a value to a variable (or a constant) :
 
 The value of the variable _A_ is now **1**. In Algogo :
 
-![A <- 0 A <- A + 1](https://github.com/Skyost/Algogo/blob/gh-pages/assets/img/wiki-images/basics/assignment.png)
+![A <- 0 A <- A + 1](https://github.com/Skyost/Algogo/blob/master/docs/assets/img/wiki/basics/assignment.png)
 
 ### Condition
 With this instruction, you can run a specific action only if one (or more) condition is met.
@@ -49,7 +49,7 @@ You can run an action if the condition is not satisfied too, with an _ELSE_ bloc
 
 In this snippet, we are first giving the value **1** to _A_ and testing if this variable is equal to **0**. It is false so we are going to run the code below the _ELSE_. In Algogo :
 
-![A <- 1 IF A == 0 ...](https://github.com/Skyost/Algogo/blob/gh-pages/assets/img/wiki-images/basics/condition.png)
+![A <- 1 IF A == 0 ...](https://github.com/Skyost/Algogo/blob/master/docs/assets/img/wiki/basics/condition.png)
 
 ### Input and output (I/O)
 You can prompt the user to give a value to a variable :
@@ -64,7 +64,7 @@ Now we are going to combine this with the output instruction :
 
 The algorithm will output what the user has entered. In Algogo :
 
-![READ_VARIABLE A SHOW_VARIABLE A](https://github.com/Skyost/Algogo/blob/gh-pages/assets/img/wiki-images/basics/io.png)
+![READ_VARIABLE A SHOW_VARIABLE A](https://github.com/Skyost/Algogo/blob/master/docs/assets/img/wiki/basics/io.png)
 
 ### Loops
 An algorithm can run an action multiple times thanks to something called _loops_. There are two main types of loops :
@@ -79,7 +79,7 @@ This instruction allows you to run a specific action while a condition is met. E
 
 This snippet while run the code below the _WHILE_ 10 times and will display `1 2 3 4 5 6 7 8 9 10`. In Algogo : 
 
-![A <- 0 WHILE A < 10 ...](https://github.com/Skyost/Algogo/blob/gh-pages/assets/img/wiki-images/basics/while.png)
+![A <- 0 WHILE A < 10 ...](https://github.com/Skyost/Algogo/blob/master/docs/assets/img/wiki/basics/while.png)
 
 #### For
 This loop is used to repeat a section of code known number of times. Sometimes it is the computer that knows how many times, not you, but it is still known. An example :
@@ -89,7 +89,7 @@ This loop is used to repeat a section of code known number of times. Sometimes i
 
 This code will run exactly the same action as the previous one. It is your job to choose the most optimized instruction. In Algogo :
 
-![FOR A FROM 0 TO 10 ...](https://github.com/Skyost/Algogo/blob/gh-pages/assets/img/wiki-images/basics/for.png)
+![FOR A FROM 0 TO 10 ...](https://github.com/Skyost/Algogo/blob/master/docs/assets/img/wiki/basics/for.png)
 
 ## Conclusion
 We have seen everything we need to begin in Algogo with a correct level. Take your keyboards !
