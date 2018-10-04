@@ -19,4 +19,4 @@ The new node will be added to the selected node. Therefore, if you want to creat
 
 <img src="https://github.com/Skyost/Algogo/blob/master/docs/assets/img/wiki/algogo-mobile/add-line.png" title="Add line" alt="Add line" height="500"/>
 
-Like in Algogo Desktop, you can only click on the buttons that use variables (like _Input variable..._ or _Print variable..._) only if your algorithm contains at least one variable.     
+Like in Algogo Desktop, you can click on the buttons that use variables (like _Input variable..._ or _Print variable..._) only if your algorithm contains at least one variable.     
