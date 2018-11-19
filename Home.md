@@ -56,12 +56,16 @@ Here is a list of supported constants :
 And here is a list of supported functions :
 
 * [**EXP**(_n_)](https://en.wikipedia.org/wiki/Exponential_function)
-* [**LOG**(_x_)](https://en.wikipedia.org/wiki/Natural_logarithm)
+* [**LOG**(_x_)](https://en.wikipedia.org/wiki/Common_logarithm)
+* [**LOG10**(_x_)](https://en.wikipedia.org/wiki/Natural_logarithm)
+* [**LOG2**(_x_)](https://en.wikipedia.org/wiki/Binary_logarithm)
 * [**SQRT**(_x_)](https://en.wikipedia.org/wiki/Square_root)
 * [**ROOT**(_x_, _n_)](https://en.wikipedia.org/wiki/Nth_root)
 * [**ABS**(_number_)](https://en.wikipedia.org/wiki/Absolute_value)
 * [**BERNOULLI**(_index_)](https://en.wikipedia.org/wiki/Bernoulli_number)
+* [**CEILING**(_number_)](https://en.wikipedia.org/wiki/Floor_and_ceiling_functions)
 * [**FACTORIAL**(_number_)](https://en.wikipedia.org/wiki/Factorial)
+* [**FLOOR**(_number_)](https://en.wikipedia.org/wiki/Floor_and_ceiling_functions)
 * **MAX**(_number1_, _number2_, _..._, _numbern_)
 * **MIN**(_number1_, _number2_, _..._, _numbern_)
 * **RANDOM**(_min_, _max_)
